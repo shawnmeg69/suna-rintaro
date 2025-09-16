@@ -1,0 +1,2 @@
+# suna-rintaro
+Ganon lang
